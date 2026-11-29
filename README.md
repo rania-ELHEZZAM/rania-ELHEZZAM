@@ -34,9 +34,6 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
-     height="45" alt="Amazon Web Services" title="AWS"/>
-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg"
      height="45" alt="Microsoft Azure" title="Azure"/>
 <img src="https://cdn.simpleicons.org/linux/FCC624" width="42" alt="Linux" title="Linux"/>
