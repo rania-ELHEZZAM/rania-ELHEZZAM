@@ -84,30 +84,33 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 ## Let's Connect
 
-Feel free to explore my projects or get in touch!
 
-<div align="center">
+<p>
+  Interested in my work or have an opportunity in mind?
+  <br/>
+  I'd love to connect and exchange ideas.
+</p>
 
 
-<!-- ===================== CONNECT ===================== -->
-
-<div align="center">
-
-Feel free to explore my projects or get in touch!
 
 <a href="https://rania-elhezzam.github.io/">
-  <img src="https://img.shields.io/badge/Visit_My_Portfolio-CBA6F7?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Visit my portfolio"/>
+  <img src="https://img.shields.io/badge/◈_EXPLORE_MY_PORTFOLIO-8E5AA8?style=for-the-badge&logoColor=white" alt="Explore my portfolio"/>
 </a>
-
-
+&nbsp;
 <a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Rania_ELHEZZAM-72D6D0?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-72D6D0?style=for-the-badge&logo=linkedin&logoColor=17152B" alt="Connect on LinkedIn"/>
 </a>
 
 
-*Curious by nature. Always learning.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;section=footer&amp;color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Footer banner"/>
+<p>
+  <i>Curious by nature. Driven by knowledge. Always learning.</i>
+</p>
+
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Decorative gradient footer"/>
 
 </div>
+
 
