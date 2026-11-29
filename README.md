@@ -42,27 +42,6 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 ---
 
-## Technologies & Tools
-
-<div align="center">
-
-<img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="42" alt="Amazon Web Services" title="Amazon Web Services"/>
-<img src="https://cdn.simpleicons.org/microsoftazure/35A7FF" width="42" alt="Microsoft Azure" title="Microsoft Azure"/>
-<img src="https://cdn.simpleicons.org/linux/FCC624" width="42" alt="Linux" title="Linux"/>
-<img src="https://cdn.simpleicons.org/ubuntu/E95420" width="42" alt="Ubuntu" title="Ubuntu"/>
-<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" alt="Wireshark" title="Wireshark"/>
-<img src="https://cdn.simpleicons.org/python/3776AB" width="42" alt="Python" title="Python"/>
-<img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="42" alt="Java" title="Java"/>
-<img src="https://cdn.simpleicons.org/cplusplus/00599C" width="42" alt="C++" title="C++"/>
-<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript" title="JavaScript"/>
-<img src="https://cdn.simpleicons.org/flask/FFFFFF" width="42" alt="Flask" title="Flask"/>
-<img src="https://cdn.simpleicons.org/git/F05032" width="42" alt="Git" title="Git"/>
-<img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="42" alt="OpenCV" title="OpenCV"/>
-
-</div>
-
----
-
 ## Featured Projects
 
 <div align="center">
