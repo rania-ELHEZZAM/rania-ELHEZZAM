@@ -19,15 +19,6 @@
   alt="Animated introduction"
 />
 
-
-
-<!-- Minimal technology identity -->
-<img src="https://img.shields.io/badge/SECURITY-17152B?style=flat-square&logo=protonvpn&logoColor=72D6D0"/>
-<img src="https://img.shields.io/badge/CLOUD-17152B?style=flat-square&logo=icloud&logoColor=CBA6F7"/>
-<img src="https://img.shields.io/badge/AI-17152B?style=flat-square&logo=tensorflow&logoColor=72D6D0"/>
-
-
-
 </div>
 
 
