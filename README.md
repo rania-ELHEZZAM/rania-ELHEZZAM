@@ -34,8 +34,9 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 <div align="center">
 
-<img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="42" alt="AWS" title="Amazon Web Services"/>
-<img src="https://cdn.simpleicons.org/microsoftazure/35A7FF" width="42" alt="Azure" title="Microsoft Azure"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" height="32" alt="AWS" title="Amazon Web Services"/>
+
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" height="32" alt="Azure" title="Microsoft Azure"/>
 <img src="https://cdn.simpleicons.org/linux/FCC624" width="42" alt="Linux" title="Linux"/>
 <img src="https://cdn.simpleicons.org/ubuntu/E95420" width="42" alt="Ubuntu" title="Ubuntu"/>
 <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" alt="Wireshark" title="Wireshark"/>
