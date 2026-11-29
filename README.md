@@ -21,14 +21,25 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 ### Areas of Interest
 
-<p>
-<img src="https://img.shields.io/badge/Cloud%20Security-17152B?style=flat-square&logo=icloud&logoColor=72D6D0"/>
-<img src="https://img.shields.io/badge/Network%20Security-17152B?style=flat-square&logo=cisco&logoColor=72D6D0"/>
-<img src="https://img.shields.io/badge/Risk%20Management-17152B?style=flat-square&logo=datadog&logoColor=72D6D0"/>
-<img src="https://img.shields.io/badge/Governance%20%26%20Compliance-17152B?style=flat-square&logo=securityscorecard&logoColor=72D6D0"/>
-<img src="https://img.shields.io/badge/Security%20Auditing-17152B?style=flat-square&logo=owasp&logoColor=72D6D0"/>
-<img src="https://img.shields.io/badge/AI%20for%20Cybersecurity-17152B?style=flat-square&logo=tensorflow&logoColor=72D6D0"/>
+
+<!-- ===================== AREAS OF INTEREST ===================== -->
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cloud%20Security-211B35?style=flat&logo=cloudflare&logoColor=F38020" height="30" alt="Cloud Security"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Network%20Security-211B35?style=flat&logo=wireshark&logoColor=72D6D0" height="30" alt="Network Security"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Risk%20Management-211B35?style=flat&logo=datadog&logoColor=CBA6F7" height="30" alt="Risk Management"/>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Governance%20%26%20Compliance-211B35?style=flat&logo=securityscorecard&logoColor=72D6D0" height="30" alt="Governance and Compliance"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Security%20Auditing-211B35?style=flat&logo=owasp&logoColor=CBA6F7" height="30" alt="Security Auditing"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/AI%20for%20Cybersecurity-211B35?style=flat&logo=tensorflow&logoColor=FFB86C" height="30" alt="AI for Cybersecurity"/>
+</p>
+
 
 ## Technologies & Tools
 
