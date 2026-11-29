@@ -92,7 +92,7 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 </p>
 
 
-
+<div align="center">
 <a href="https://rania-elhezzam.github.io/">
   <img src="https://img.shields.io/badge/◈_EXPLORE_MY_PORTFOLIO-8E5AA8?style=for-the-badge&logoColor=white" alt="Explore my portfolio"/>
 </a>
