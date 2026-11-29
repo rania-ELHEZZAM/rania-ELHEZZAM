@@ -23,7 +23,7 @@
 
 ## About Me
 
-I'm a Computer Engineering student specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligenc.
+I'm a Computer Engineering student specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligence.
 
 I'm interested in both the technical and organizational sides of cybersecurity: securing systems and infrastructure, understanding security risks, and helping organizations improve their security practices.
 
