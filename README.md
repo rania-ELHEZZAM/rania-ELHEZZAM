@@ -1,23 +1,22 @@
 
-
 <!-- ===================== ANIMATED HEADER ===================== -->
 
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:17152B,35:4B315F,70:8E5AA8,100:72D6D0&text=Hey%2C%20I'm%20Rania&fontColor=FFFFFF&fontSize=48&fontAlignY=35&animation=fadeIn&desc=%20&section=header"
+  src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:17152B,35:4B315F,70:8E5AA8,100:72D6D0&fontColor=FFFFFF&animation=twinkling&section=header"
   width="100%"
-  alt="Hey, I'm Rania"
+  alt="Animated gradient background"
 />
 
-
-
 <img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=700&height=50&lines=Cybersecurity+Engineering+Student;Exploring+Cloud+%26+Infrastructure+Security;AI+for+Cybersecurity;Breaking+Things+%28Ethically%29+%7C+Building+Solutions;Learning.+Building.+Securing."
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=850&height=65&lines=Hey%2C+I'm+Rania+%F0%9F%91%8B;Cybersecurity+Engineering+Student;Exploring+Cloud+%26+Infrastructure+Security;AI+for+Cybersecurity;Breaking+Things+%28Ethically%29+%7C+Building+Solutions;Learning.+Building.+Securing."
+  width="100%"
   alt="Animated introduction"
 />
 
 </div>
+
 
 
 <!-- ================================================ -->
