@@ -41,13 +41,6 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 ## Let's Connect
 
-Feel free to explore my projects or get in touch!
-
-<div align="center">
-
-<h3 align="center">Let's Connect</h3>
-
-<p align="center">
   Feel free to explore my projects or get in touch!
 </p>
 
