@@ -9,7 +9,7 @@
   alt="Hey, I'm Rania"
 />
 
-<br/>
+
 
 <img
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=700&height=50&lines=Cybersecurity+Engineering+Student;Exploring+Cloud+%26+Infrastructure+Security;AI+for+Cybersecurity;Breaking+Things+%28Ethically%29+%7C+Building+Solutions;Learning.+Building.+Securing."
@@ -24,7 +24,7 @@
 
 ## About Me
 
-Hi! I'm **Rania**, a Computer Engineering student specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligenc.
+I'm a Computer Engineering student specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligenc.
 
 I'm interested in both the technical and organizational sides of cybersecurity: securing systems and infrastructure, understanding security risks, and helping organizations improve their security practices.
 
