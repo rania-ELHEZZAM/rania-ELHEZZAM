@@ -102,22 +102,18 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
   <img src="https://cdn.simpleicons.org/linkedin/72D6D0" width="68" height="68" alt="LinkedIn"/>
 </a>
 
-<br/><br/><br/>
+<br/>
 
 <p>
   <i>Curious by nature. Driven by knowledge. Always learning.</i>
 </p>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Decorative gradient footer"/>
-
-</div>
-
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Decorative gradient footer"/>
 
 </div>
+
+
 
 
