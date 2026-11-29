@@ -88,22 +88,27 @@ Feel free to explore my projects or get in touch!
 
 <div align="center">
 
+
+<!-- ===================== CONNECT ===================== -->
+
+<div align="center">
+
 <a href="https://rania-elhezzam.github.io/">
-<img src="https://img.shields.io/badge/Visit_My_Portfolio-CBA6F7?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Visit my portfolio"/>
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-17152B?style=for-the-badge&logo=firefoxbrowser&logoColor=CBA6F7&labelColor=17152B" alt="Explore my portfolio"/>
 </a>
-
-
-
+&nbsp;
 <a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
-<img src="https://img.shields.io/badge/LinkedIn-Rania_ELHEZZAM-72D6D0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LET'S%20CONNECT-17152B?style=for-the-badge&logo=linkedin&logoColor=72D6D0&labelColor=17152B" alt="Connect on LinkedIn"/>
 </a>
 
+<br/><br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:17152B,50:CBA6F7,100:72D6D0&section=footer" width="35%" alt=""/>
 
-<i>Curious by nature. Always learning.</i>
+<br/>
 
-
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Footer banner"/>
+<sub>CURIOUS BY NATURE&nbsp; · &nbsp;ALWAYS LEARNING</sub>
 
 </div>
+
+
