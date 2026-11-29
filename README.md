@@ -93,14 +93,19 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 </p>
 
 
+
 <div align="center">
-<a href="https://rania-elhezzam.github.io/">
-  <img src="https://img.shields.io/badge/◈_EXPLORE_MY_PORTFOLIO-8E5AA8?style=for-the-badge&logoColor=white" alt="Explore my portfolio"/>
+
+<a href="https://rania-elhezzam.github.io/" title="Portfolio">
+  <img src="https://api.iconify.design/lucide/folder-code.svg?color=%238E5AA8" width="48" height="48" alt="Portfolio"/>
 </a>
-&nbsp;
-<a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
-  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-72D6D0?style=for-the-badge&logo=linkedin&logoColor=17152B" alt="Connect on LinkedIn"/>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/" title="LinkedIn">
+  <img src="https://cdn.simpleicons.org/linkedin/72D6D0" width="48" height="48" alt="LinkedIn"/>
 </a>
+
+</div>
+
 
 
 
