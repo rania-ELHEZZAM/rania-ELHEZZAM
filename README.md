@@ -80,8 +80,11 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 </div>
 
-## Let's Connect
+<!-- ===================== CONNECT ===================== -->
 
+<div align="center">
+
+<h2>Let's Connect</h2>
 
 <p>
   Interested in my work or have an opportunity in mind?
@@ -89,21 +92,27 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
   I'd love to connect and exchange ideas.
 </p>
 
+<br/>
 
-<div align="center">
-<a href="https://rania-elhezzam.github.io/">
-  <img src="https://img.shields.io/badge/◈_EXPLORE_MY_PORTFOLIO-8E5AA8?style=for-the-badge&logoColor=white" alt="Explore my portfolio"/>
+<a href="https://rania-elhezzam.github.io/" target="_blank" title="Visit my Portfolio">
+  <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%238E5AA8" width="68" height="68" alt="Portfolio"/>
 </a>
-&nbsp;
-<a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
-  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-72D6D0?style=for-the-badge&logo=linkedin&logoColor=17152B" alt="Connect on LinkedIn"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/" target="_blank" title="Connect on LinkedIn">
+  <img src="https://cdn.simpleicons.org/linkedin/72D6D0" width="68" height="68" alt="LinkedIn"/>
 </a>
 
-
+<br/><br/><br/>
 
 <p>
   <i>Curious by nature. Driven by knowledge. Always learning.</i>
 </p>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Decorative gradient footer"/>
+
+</div>
 
 
 
