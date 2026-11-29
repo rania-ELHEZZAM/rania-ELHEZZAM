@@ -22,93 +22,55 @@
 
 ## ✦ About Me
 
-Hello! I'm **Rania ELHEZZAM**, a fifth-year Computer Engineering student at **EMSI Marrakech**, specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligence (IA2).
+Hi! I'm **Rania**, a Computer Engineering student at **EMSI Marrakech**, specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligence (IA2).
 
-I'm interested in understanding how systems work, how security weaknesses can be identified, and how technology can be used to build more secure infrastructures.
+I'm interested in both the technical and organizational sides of cybersecurity: securing systems and infrastructure, understanding security risks, and helping organizations improve their security practices.
 
-My current areas of interest include:
+I enjoy learning through hands-on labs, exploring new tools, and working on practical projects in virtual environments.
 
-- Cloud and infrastructure security
-- Network security and security monitoring
-- Security auditing and risk assessment
-- Threat detection and network anomaly analysis
-- Artificial Intelligence applied to cybersecurity
+### ✧ Things I enjoy exploring ✧
 
-I enjoy working on practical cybersecurity projects in virtualized lab environments, combining technical implementation with security analysis and documentation.
-
-<div align="center">
-
-### ✧ Currently looking for ✧
-
-**A 6-month Final-Year Engineering Internship (PFE)**  
-Cybersecurity | Cloud Security | Infrastructure Security | AI
-
-Starting February 2027 · Based in Morocco · Open to relocation
+- ☁️ Cloud and Infrastructure Security
+- 🌐 Network Security and Monitoring
+- 🛡️ Risk Management and Risk Assessment
+- 📋 Governance, Risk &amp; Compliance (GRC)
+- 🔍 Security Auditing and ISO 27001
+- 🤖 AI and Machine Learning for Cybersecurity
 
 </div>
 
 ---
 
-## ♡ Technical Skills
+## ♡ Technologies &amp; tools
 
-### ☁️ Cloud & Infrastructure Security
+<div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/IAM-Access_Control-8E5AA8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prowler-Cloud_Auditing-72D6D0?style=for-the-badge"/>
-</p>
+<img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="42" alt="Amazon Web Services" title="Amazon Web Services"/>
 
-### 🌐 Network Security & Monitoring
+<img src="https://cdn.simpleicons.org/microsoftazure/35A7FF" width="42" alt="Microsoft Azure" title="Microsoft Azure"/>
 
-<p>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-004B87?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/tcpdump-Network_Analysis-4B315F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Wazuh-Security_Monitoring-8E5AA8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Zabbix-Monitoring-D40000?style=for-the-badge&logo=zabbix&logoColor=white"/>
-</p>
+<img src="https://cdn.simpleicons.org/linux/FCC624" width="42" alt="Linux" title="Linux"/>
 
-### 🛡️ Security Assessment & Investigation
+<img src="https://cdn.simpleicons.org/ubuntu/E95420" width="42" alt="Ubuntu" title="Ubuntu"/>
 
-<p>
-<img src="https://img.shields.io/badge/OpenVAS-Vulnerability_Assessment-72D6D0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Nuclei-Security_Scanning-8E5AA8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TheHive-Incident_Response-F4A7C5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cortex-Security_Investigation-4B315F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MONARC-Risk_Assessment-CBA6F7?style=for-the-badge"/>
-</p>
+<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" alt="Wireshark" title="Wireshark"/>
 
-### 💻 Programming & Development
+<img src="https://cdn.simpleicons.org/python/3776AB" width="42" alt="Python" title="Python"/>
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+<img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="42" alt="Java" title="Java"/>
 
-### 🤖 Artificial Intelligence
+<img src="https://cdn.simpleicons.org/cplusplus/00599C" width="42" alt="C++" title="C++"/>
 
-<p>
-<img src="https://img.shields.io/badge/Machine_Learning-8E5AA8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep_Learning-CBA6F7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Analysis-72D6D0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer_Vision-F4A7C5?style=for-the-badge"/>
-</p>
+<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript" title="JavaScript"/>
 
-### 🐧 Systems & Tools
+<img src="https://cdn.simpleicons.org/flask/FFFFFF" width="42" alt="Flask" title="Flask"/>
 
-<p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white"/>
-<img src="https://img.shields.io/badge/Virtualization-Lab_Environments-4B315F?style=for-the-badge"/>
-</p>
+<img src="https://cdn.simpleicons.org/git/F05032" width="42" alt="Git" title="Git"/>
+
+<img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="42" alt="OpenCV" title="OpenCV"/>
+
+</div>
+
 
 ---
 
@@ -116,164 +78,31 @@ Starting February 2027 · Based in Morocco · Open to relocation
 
 <div align="center">
 
-### 🔐 Secure Administrative Bastion
 
-<img src="https://img.shields.io/badge/Infrastructure_Security-8E5AA8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Linux-72D6D0?style=flat-square"/>
-<img src="https://img.shields.io/badge/MFA-F4A7C5?style=flat-square"/>
 
 </div>
 
-A virtualized infrastructure project focused on securing administrative access and improving session traceability.
 
-**Key implementation areas:**
 
-- Multi-factor authentication using TOTP
-- Individual user accounts
-- SSH access controls
-- Administrative session monitoring and traceability
+## ⌯⌲ Let's Connect
 
----
+Feel free to explore my projects or get in touch!
 
-<div align="center">
-
-### 🧠 AI-Assisted Reconnaissance
-
-<img src="https://img.shields.io/badge/Attack_Surface_Mapping-8E5AA8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Nmap-72D6D0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Nuclei-F4A7C5?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLM-4B315F?style=flat-square"/>
-
-</div>
-
-A reconnaissance pipeline designed to identify exposed services, analyze security findings, and support vulnerability prioritization.
-
-**Key implementation areas:**
-
-- Service discovery with Nmap
-- Security finding detection with Nuclei
-- LLM-assisted analysis of findings
-- Attack surface mapping and risk assessment
-
----
-
-<div align="center">
-
-### 📡 SupResML — Network Anomaly Detection
-
-<img src="https://img.shields.io/badge/Machine_Learning-8E5AA8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Network_Security-72D6D0?style=flat-square"/>
-<img src="https://img.shields.io/badge/IDS-F4A7C5?style=flat-square"/>
-
-</div>
-
-A machine learning-based intrusion detection project focused on identifying anomalous network traffic.
-
-**Project focus:**
-
-- Network traffic analysis
-- Machine learning for anomaly detection
-- Intrusion detection system concepts
-
----
-
-<div align="center">
-
-### 🛡️ Cisco ACL Monitoring
-
-<img src="https://img.shields.io/badge/Network_Monitoring-8E5AA8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Cisco_ACL-72D6D0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Python-F4A7C5?style=flat-square"/>
-
-</div>
-
-A centralized network event monitoring system designed to identify intrusion attempts blocked by Cisco ACLs.
-
-**Key implementation areas:**
-
-- Monitoring network security events
-- Detecting blocked intrusion attempts
-- Automated email alert generation
-
----
-
-<div align="center">
-
-### ⛓️ Blockchain-Based Evidence Management
-
-<img src="https://img.shields.io/badge/Blockchain-8E5AA8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Solidity-72D6D0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Ethereum-F4A7C5?style=flat-square"/>
-
-</div>
-
-A decentralized application designed to support the integrity and traceability of digital evidence.
-
-**Key implementation areas:**
-
-- Smart contracts using Solidity
-- Data hashing and integrity
-- Digital evidence traceability
-
----
-
-## 💼 Professional Experience
-
-### Cybersecurity Intern
-**Mohammed VI University Hospital** · 2026
-
-Contributed to the implementation of a secure administrative bastion in a virtualized environment, including MFA/TOTP, SSH access controls, and administrative session traceability.
-
-### Software Development Intern
-**ONDA** · July 2025
-
-Developed a security incident management application with user authentication and a monitoring dashboard using Python, Flask, SQLite, JavaScript, and Chart.js.
-
----
-
-## 🎓 Education
-
-**Engineering Program in Computer Science and Networks**  
-Moroccan School of Engineering Sciences (EMSI)  
-Marrakech, Morocco · 2022–2027  
-Specialization: Cybersecurity, Infrastructure and Networks
-
-**Master's Program in Artificial Intelligence (IA2)**  
-Dual-degree program · In progress
-
----
-
-## 🌷 Beyond Cybersecurity
-
-Outside my technical work, I enjoy:
-
-♟️ Chess  
-🐎 Horse riding  
-📖 Reading scientific articles  
-🍳 Cooking  
-✨ Continuous learning
-
----
-
-## 📬 Let's Connect
-
-I'm always interested in connecting with people working in cybersecurity, cloud security, infrastructure, and AI.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
-<img src="https://img.shields.io/badge/LinkedIn-Rania_ELHEZZAM-CBA6F7?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://rania-elhezzam.github.io/">
+  <img src="https://img.shields.io/badge/Visit_My_Portfolio-CBA6F7?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Visit my portfolio"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Location-Marrakech%2C%20Morocco-72D6D0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Available_for-6--Month_PFE-F4A7C5?style=flat-square"/>
+<a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
+  <img src="https://img.shields.io/badge/LinkedIn-Rania_ELHEZZAM-72D6D0?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
+</a>
 
 <br/><br/>
 
-**Learning with curiosity. Building with purpose. Securing with care.**
+*Curious by nature. Always learning.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Decorative profile footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;section=footer&amp;color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Footer banner"/>
 
 </div>
+
