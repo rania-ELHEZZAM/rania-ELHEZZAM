@@ -48,12 +48,6 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 ---
 
-## A little beyond tech
-
-Outside cybersecurity, I enjoy horse riding, chess, reading scientific articles, cooking, and continuously learning new things.
-
----
-
 <div align="center">
 
 ### Let's connect ♡
