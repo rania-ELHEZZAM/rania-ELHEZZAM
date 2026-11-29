@@ -9,17 +9,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=650&lines=Cybersecurity+Engineering+Student;Cloud+%26+Infrastructure+Security;AI+for+Cybersecurity;Learning.+Building.+Securing." alt="Typing introduction"/>
 
-<br/>
-
-<a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-CBA6F7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<img src="https://img.shields.io/badge/Location-Marrakech%2C%20Morocco-72D6D0?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-<img src="https://img.shields.io/badge/Status-Open%20to%20PFE-F4A7C5?style=for-the-badge&logo=target&logoColor=white" alt="Open to PFE"/>
-
 </div>
-
----
 
 ## About Me
 
@@ -40,7 +30,6 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 <img src="https://img.shields.io/badge/AI%20for%20Cybersecurity-17152B?style=flat-square&logo=tensorflow&logoColor=72D6D0"/>
 </p>
 
----
 
 ## Featured Projects
 
@@ -49,8 +38,6 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 <!-- Add your project cards here -->
 
 </div>
-
----
 
 ## Let's Connect
 
