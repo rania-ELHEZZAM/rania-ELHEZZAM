@@ -1,19 +1,16 @@
 
-
 <!-- ===================== ANIMATED HEADER ===================== -->
 
 <div align="center">
 
-<!-- Animated gradient banner -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:17152B,35:4B315F,70:8E5AA8,100:72D6D0&text=Hey%2C%20I'm%20Rania&fontColor=FFFFFF&fontSize=48&fontAlignY=40&animation=fadeIn&desc=CYBERSECURITY%20%7C%20CLOUD%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=13&descAlignY=62&descColor=E8D9F5&section=header"
+  src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:17152B,35:4B315F,70:8E5AA8,100:72D6D0&text=Hey%2C%20I'm%20Rania&fontColor=FFFFFF&fontSize=48&fontAlignY=35&animation=fadeIn&desc=%20&section=header"
   width="100%"
   alt="Hey, I'm Rania"
 />
 
+<br/>
 
-
-<!-- Animated typing introduction -->
 <img
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=700&height=50&lines=Cybersecurity+Engineering+Student;Exploring+Cloud+%26+Infrastructure+Security;AI+for+Cybersecurity;Breaking+Things+%28Ethically%29+%7C+Building+Solutions;Learning.+Building.+Securing."
   alt="Animated introduction"
