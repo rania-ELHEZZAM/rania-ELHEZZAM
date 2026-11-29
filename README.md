@@ -82,9 +82,7 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 <!-- ===================== CONNECT ===================== -->
 
-<div align="center">
-
-<h2>Let's Connect</h2>
+## Let's Connect
 
 <p>
   Interested in my work or have an opportunity in mind?
