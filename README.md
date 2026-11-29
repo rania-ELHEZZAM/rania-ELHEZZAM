@@ -34,18 +34,28 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg"
-     height="45" alt="Microsoft Azure" title="Azure"/>
-<img src="https://cdn.simpleicons.org/linux/FCC624" width="42" alt="Linux" title="Linux"/>
-<img src="https://cdn.simpleicons.org/ubuntu/E95420" width="42" alt="Ubuntu" title="Ubuntu"/>
-<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" alt="Wireshark" title="Wireshark"/>
-<img src="https://cdn.simpleicons.org/python/3776AB" width="42" alt="Python" title="Python"/>
-<img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="42" alt="Java" title="Java"/>
-<img src="https://cdn.simpleicons.org/cplusplus/00599C" width="42" alt="C++" title="C++"/>
-<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript" title="JavaScript"/>
-<img src="https://cdn.simpleicons.org/flask/FFFFFF" width="42" alt="Flask" title="Flask"/>
-<img src="https://cdn.simpleicons.org/git/F05032" width="42" alt="Git" title="Git"/>
-<img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="42" alt="OpenCV" title="OpenCV"/>
+<div align="center">
+
+<!-- Security distributions -->
+<img src="https://cdn.simpleicons.org/kalilinux/557C94" width="48" alt="Kali Linux" title="Kali Linux"/>
+<img src="https://cdn.simpleicons.org/parrotsecurity/15E0ED" width="48" alt="Parrot Security" title="Parrot Security"/>
+
+<!-- Pentesting & Web Security -->
+<img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="48" alt="Burp Suite" title="Burp Suite"/>
+<img src="https://cdn.simpleicons.org/metasploit/2596CD" width="48" alt="Metasploit" title="Metasploit"/>
+<img src="https://cdn.simpleicons.org/owasp/FFFFFF" width="48" alt="OWASP" title="OWASP"/>
+<img src="https://cdn.simpleicons.org/zap/00549E" width="48" alt="OWASP ZAP" title="OWASP ZAP"/>
+
+<!-- Network Security -->
+<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="48" alt="Wireshark" title="Wireshark"/>
+<img src="https://cdn.simpleicons.org/pfsense/FFFFFF" width="48" alt="pfSense" title="pfSense"/>
+
+<!-- Cybersecurity Platforms -->
+<img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="48" alt="Hack The Box" title="Hack The Box"/>
+<img src="https://cdn.simpleicons.org/tryhackme/FFFFFF" width="48" alt="TryHackMe" title="TryHackMe"/>
+
+</div>
+
 
 </div>
 
