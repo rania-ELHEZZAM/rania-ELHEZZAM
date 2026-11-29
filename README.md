@@ -1,25 +1,26 @@
 
-<!-- =============== CYBER GAME HEADER =============== -->
+
+<!-- ===================== ANIMATED HEADER ===================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:080B18,30:24133F,65:653B91,100:20C9B5&text=RANIA.exe&fontColor=FFFFFF&fontSize=65&fontAlignY=50&animation=twinkling" width="100%" />
+<!-- Animated gradient banner -->
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:17152B,35:4B315F,70:8E5AA8,100:72D6D0&text=Hey%2C%20I'm%20Rania&fontColor=FFFFFF&fontSize=48&fontAlignY=40&animation=fadeIn&desc=CYBERSECURITY%20%7C%20CLOUD%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=13&descAlignY=62&descColor=E8D9F5&section=header"
+  width="100%"
+  alt="Hey, I'm Rania"
+/>
 
-<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2200&pause=700&color=72D6D0&center=true&vCenter=true&width=650&height=45&lines=%3E+INITIALIZING+PLAYER...;%3E+CYBERSECURITY+ENGINEER+IN+PROGRESS;%3E+SYSTEMS+ARE+MEANT+TO+BE+UNDERSTOOD;%3E+THINK.+HACK.+DEFEND.;%3E+WELCOME+TO+MY+DIGITAL+WORLD." />
 
-<br/>
-
-<img src="https://img.shields.io/badge/PLAYER-01-CBA6F7?style=flat-square&labelColor=17152B"/>
-<img src="https://img.shields.io/badge/CLASS-CYBERSECURITY-72D6D0?style=flat-square&labelColor=17152B"/>
-<img src="https://img.shields.io/badge/MODE-LEARNING%20%26%20BUILDING-F4A7C5?style=flat-square&labelColor=17152B"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3500&pause=1500&color=CBA6F7&center=true&vCenter=true&width=500&height=25&lines=%5BSYSTEM+ONLINE%5D;%5BETHICAL+HACKING+MODE%3A+ACTIVE%5D;%5BNEXT+MISSION%3A+UNKNOWN%5D" />
+<!-- Animated typing introduction -->
+<img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=700&height=50&lines=Cybersecurity+Engineering+Student;Exploring+Cloud+%26+Infrastructure+Security;AI+for+Cybersecurity;Breaking+Things+%28Ethically%29+%7C+Building+Solutions;Learning.+Building.+Securing."
+  alt="Animated introduction"
+/>
 
 </div>
+
 
 <!-- ================================================ -->
 
