@@ -13,11 +13,11 @@
 
 ## About Me
 
-Hi! I'm **Rania**, a Computer Engineering student specializing in Cybersecurity and Artificial Intelligence.
+Hi! I'm **Rania**, a Computer Engineering student at **EMSI Marrakech**, specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligence (IA2).
 
 I'm interested in both the technical and organizational sides of cybersecurity: securing systems and infrastructure, understanding security risks, and helping organizations improve their security practices.
 
-I enjoy learning through hands-on labs, exploring new tools, and working on practical projects in authorized environments.
+I enjoy learning through hands-on labs, exploring new tools, and working on practical projects in virtual environments.
 
 ### Areas of Interest
 
@@ -30,35 +30,49 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 <img src="https://img.shields.io/badge/AI%20for%20Cybersecurity-17152B?style=flat-square&logo=tensorflow&logoColor=72D6D0"/>
 </p>
 
-
-## Featured Projects
+## Technologies & Tools
 
 <div align="center">
 
-<!-- Add your project cards here -->
+<img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="42" alt="AWS" title="Amazon Web Services"/>
+<img src="https://cdn.simpleicons.org/microsoftazure/35A7FF" width="42" alt="Azure" title="Microsoft Azure"/>
+<img src="https://cdn.simpleicons.org/linux/FCC624" width="42" alt="Linux" title="Linux"/>
+<img src="https://cdn.simpleicons.org/ubuntu/E95420" width="42" alt="Ubuntu" title="Ubuntu"/>
+<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" alt="Wireshark" title="Wireshark"/>
+<img src="https://cdn.simpleicons.org/python/3776AB" width="42" alt="Python" title="Python"/>
+<img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="42" alt="Java" title="Java"/>
+<img src="https://cdn.simpleicons.org/cplusplus/00599C" width="42" alt="C++" title="C++"/>
+<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="42" alt="JavaScript" title="JavaScript"/>
+<img src="https://cdn.simpleicons.org/flask/FFFFFF" width="42" alt="Flask" title="Flask"/>
+<img src="https://cdn.simpleicons.org/git/F05032" width="42" alt="Git" title="Git"/>
+<img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="42" alt="OpenCV" title="OpenCV"/>
+
+</div>
 
 </div>
 
 ## Let's Connect
 
-  Feel free to explore my projects or get in touch!
-</p>
+Feel free to explore my projects or get in touch!
 
 <div align="center">
 
 <a href="https://rania-elhezzam.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-CBA6F7?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Rania%20Elhezzam-72D6D0?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/Visit_My_Portfolio-CBA6F7?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Visit my portfolio"/>
 </a>
 
-<br/><br/>
+
+
+<a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
+<img src="https://img.shields.io/badge/LinkedIn-Rania_ELHEZZAM-72D6D0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+
 
 <i>Curious by nature. Always learning.</i>
 
-<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=65&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="75%" alt="Footer banner"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Footer banner"/>
 
 </div>
