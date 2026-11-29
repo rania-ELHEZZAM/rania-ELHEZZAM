@@ -13,11 +13,11 @@
 
 ## About Me
 
-Hi! I'm **Rania**, a Computer Engineering student at **EMSI Marrakech**, specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligence (IA2).
+Hi! I'm **Rania**, a Computer Engineering student specializing in Cybersecurity and Artificial Intelligence.
 
 I'm interested in both the technical and organizational sides of cybersecurity: securing systems and infrastructure, understanding security risks, and helping organizations improve their security practices.
 
-I enjoy learning through hands-on labs, exploring new tools, and working on practical projects in virtual environments.
+I enjoy learning through hands-on labs, exploring new tools, and working on practical projects in authorized environments.
 
 ### Areas of Interest
 
@@ -45,14 +45,19 @@ Feel free to explore my projects or get in touch!
 
 <div align="center">
 
+<h3 align="center">Let's Connect</h3>
+
+<p align="center">
+  Feel free to explore my projects or get in touch!
+</p>
+
+<div align="center">
+
 <a href="https://rania-elhezzam.github.io/">
-<img src="https://img.shields.io/badge/Visit_My_Portfolio-CBA6F7?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Visit my portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-CBA6F7?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Portfolio"/>
 </a>
-
-<br/><br/>
-
 <a href="https://www.linkedin.com/in/elhezzam-rania-84231326a/">
-<img src="https://img.shields.io/badge/LinkedIn-Rania_ELHEZZAM-72D6D0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Rania%20Elhezzam-72D6D0?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <br/><br/>
@@ -61,6 +66,6 @@ Feel free to explore my projects or get in touch!
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=65&section=footer&color=0:72D6D0,50:8E5AA8,100:17152B" width="75%" alt="Footer banner"/>
 
 </div>
