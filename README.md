@@ -43,7 +43,7 @@ I enjoy working on practical cybersecurity projects in virtualized lab environme
 **A 6-month Final-Year Engineering Internship (PFE)**  
 Cybersecurity | Cloud Security | Infrastructure Security | AI
 
-Starting February 2027 · Based in Morocco · Open to relocation
+Starting February 2027 · Open to relocation
 
 </div>
 
