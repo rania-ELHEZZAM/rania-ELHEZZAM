@@ -39,7 +39,7 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 </div>
 
----
+
 
 ## ♡ Technologies &amp; tools
 
@@ -72,7 +72,7 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 </div>
 
 
----
+
 
 ## ✧ Featured Projects
 
