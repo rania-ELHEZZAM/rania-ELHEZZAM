@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:17152B,45:4B315F,75:8E5AA8,100:72D6D0&text=RANIA%20ELHEZZAM&fontColor=FFFFFF&fontSize=42&fontAlignY=52&animation=fadeIn" width="100%" alt="Rania Elhezzam profile banner"/>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=650&lines=Cybersecurity+Engineering+Student;Cloud+%26+Infrastructure+Security;AI+for+Cybersecurity;Learning.+Building.+Securing." alt="Typing introduction"/>
 
