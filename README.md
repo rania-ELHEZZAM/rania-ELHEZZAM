@@ -13,11 +13,11 @@
 
 ## About Me
 
-Hi! I'm **Rania**, a Computer Engineering student at **EMSI Marrakech**, specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligence (IA2).
+Hi! I'm **Rania**, a Computer Engineering student specializing in Cybersecurity and pursuing a dual-degree Master's program in Artificial Intelligenc.
 
 I'm interested in both the technical and organizational sides of cybersecurity: securing systems and infrastructure, understanding security risks, and helping organizations improve their security practices.
 
-I enjoy learning through hands-on labs, exploring new tools, and working on practical projects in virtual environments.
+I enjoy learning through hands-on labs, exploring new tools, and working on practical projects in authorized environments.
 
 ### Areas of Interest
 
@@ -36,9 +36,15 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 
 <div align="center">
 
-<!-- Security distributions -->
+
+<div align="center">
+
+<!-- Security Distributions -->
 <img src="https://cdn.simpleicons.org/kalilinux/557C94" width="48" alt="Kali Linux" title="Kali Linux"/>
-<img src="https://cdn.simpleicons.org/parrotsecurity/15E0ED" width="48" alt="Parrot Security" title="Parrot Security"/>
+
+<!-- Reconnaissance & OSINT -->
+<img src="https://nmap.org/images/nmap-logo-256x256.png" height="48" alt="Nmap" title="Nmap"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/spiderfoot.png" height="48" alt="SpiderFoot" title="SpiderFoot"/>
 
 <!-- Pentesting & Web Security -->
 <img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="48" alt="Burp Suite" title="Burp Suite"/>
@@ -46,13 +52,16 @@ I enjoy learning through hands-on labs, exploring new tools, and working on prac
 <img src="https://cdn.simpleicons.org/owasp/FFFFFF" width="48" alt="OWASP" title="OWASP"/>
 <img src="https://cdn.simpleicons.org/zap/00549E" width="48" alt="OWASP ZAP" title="OWASP ZAP"/>
 
-<!-- Network Security -->
+<!-- Network Security & SIEM -->
 <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="48" alt="Wireshark" title="Wireshark"/>
-<img src="https://cdn.simpleicons.org/pfsense/FFFFFF" width="48" alt="pfSense" title="pfSense"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wazuh.png" height="48" alt="Wazuh" title="Wazuh"/>
 
-<!-- Cybersecurity Platforms -->
+<!-- Security Labs -->
 <img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="48" alt="Hack The Box" title="Hack The Box"/>
 <img src="https://cdn.simpleicons.org/tryhackme/FFFFFF" width="48" alt="TryHackMe" title="TryHackMe"/>
+
+</div>
+
 
 </div>
 
